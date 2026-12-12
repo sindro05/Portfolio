@@ -1,0 +1,2 @@
+Déposez ici vos photos (portrait.jpg, apropos.jpg, projet-1.jpg...).
+Puis indiquez leur chemin dans src/data.js, par exemple : src: 'photos/portrait.jpg'
